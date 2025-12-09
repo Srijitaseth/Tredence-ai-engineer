@@ -123,7 +123,7 @@ This greatly enhances observability and agent-style design.
 
 ---
 
-# 🤖 Sample Workflow: Code Review Agent
+#  Sample Workflow: Code Review Agent
 
 Steps implemented:
 
@@ -168,7 +168,7 @@ uvicorn app.main:app --reload
 
 ---
 
-# 🧪 Example Test Flow
+# Example Test Flow
 
 ### **Create Graph**
 
